@@ -1,6 +1,6 @@
 # Build your aquarium
 
-An interactive aquarium made with [Rive](https://rive.app). Add or remove marine life, rearrange the reef, and hold your cursor near a dolphin to say hello.
+An interactive aquarium made with [Rive](https://rive.app). Add or remove marine life, rearrange the reef, and say hello to the dolphins.
 
 **Play it:** https://uttom0094.github.io/rive-aquarium-site/
 
@@ -8,6 +8,7 @@ An interactive aquarium made with [Rive](https://rive.app). Add or remove marine
 
 - **Drag the water** to explore the tank.
 - **Scroll with a trackpad or mouse wheel, or pinch on a touch screen,** to zoom in and out. Swipe sideways to pan.
+- **Say hello to a dolphin:** hold your cursor near one, or tap the water (on a phone or iPad). A dolphin swims over and touches your hand.
 - **Use the sidebar** to add or remove species.
 - **Click "Edit Environment"**, then tap any rock, coral or plant to move it. Drag a corner to resize it, or press × to remove it.
 - **Click once** to turn on the sound, because browsers start pages muted until you interact with them.
